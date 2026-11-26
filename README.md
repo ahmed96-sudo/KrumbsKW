@@ -4,8 +4,8 @@ Bilingual (Arabic / English) marketing website for **Krumbs**, a Kuwait-based ba
 
 **Live:** https://krumbskw.com
 
-| Desktop (Arabic) | Mobile (English) |
-| --- | --- |
+| Desktop (Arabic)                            | Mobile (English)                          |
+| ------------------------------------------- | ----------------------------------------- |
 | ![Desktop](docs/screenshots/desktop-ar.png) | ![Mobile](docs/screenshots/mobile-en.png) |
 
 ## Highlights
@@ -20,33 +20,33 @@ Bilingual (Arabic / English) marketing website for **Krumbs**, a Kuwait-based ba
 
 ## Tech stack
 
-| Area | Choice |
-| --- | --- |
-| Framework | [Next.js 16](https://nextjs.org) (App Router, static prerender) |
-| Language | TypeScript |
-| UI | React 19, [Tailwind CSS v4](https://tailwindcss.com) |
+| Area       | Choice                                                                                                  |
+| ---------- | ------------------------------------------------------------------------------------------------------- |
+| Framework  | [Next.js 16](https://nextjs.org) (App Router, static prerender)                                         |
+| Language   | TypeScript                                                                                              |
+| UI         | React 19, [Tailwind CSS v4](https://tailwindcss.com)                                                    |
 | Components | shadcn-style `Button` (Radix Slot + class-variance-authority), [lucide-react](https://lucide.dev) icons |
-| Tooling | ESLint 9, React Compiler |
+| Tooling    | ESLint 9, React Compiler                                                                                |
 
 ## Getting started
 
 Requires Node.js 20 or later.
 
 ```bash
-git clone <your-repo-url>
-cd krumbskw.com
+git clone https://github.com/ahmed96-sudo/KrumbsKW.git
+cd KrumbsKW
 npm install
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) for Arabic or [http://localhost:3000/en](http://localhost:3000/en) for English.
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the dev server |
-| `npm run build` | Create a production build |
-| `npm start` | Serve the production build |
-| `npm run lint` | Run ESLint |
+| Command         | Description                |
+| --------------- | -------------------------- |
+| `npm run dev`   | Start the dev server       |
+| `npm run build` | Create a production build  |
+| `npm start`     | Serve the production build |
+| `npm run lint`  | Run ESLint                 |
 
 ## Project structure
 
