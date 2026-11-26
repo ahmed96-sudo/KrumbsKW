@@ -29,7 +29,7 @@ export function pageMetadata(locale: Locale): Metadata {
 /** Root <html>/<body> for one language (each language has its own root layout). */
 export default function PageShell({ locale, children }: { locale: Locale; children: React.ReactNode }) {
   return (
-    <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
+    <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"} data-scroll-behavior="smooth">
       <body className={`${poppins.className} font-sans antialiased h-full py-1`}>{children}</body>
     </html>
   )

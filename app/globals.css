@@ -211,3 +211,8 @@ body {
 .ltr {
   direction: ltr;
 }
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
